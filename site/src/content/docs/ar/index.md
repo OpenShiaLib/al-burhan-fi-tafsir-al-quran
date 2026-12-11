@@ -6,11 +6,8 @@ hero:
   title: "البرهان في تفسير القرآن المجلد 1"
   tagline: "119 فصلاً · 19 صفحة طباعية · 0 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/al-burhan-fi-tafsir-al-quran/releases/latest/download/al-burhan-fi-tafsir-al-quran-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/al-burhan-fi-tafsir-al-quran/releases/latest/download/al-burhan-fi-tafsir-al-quran-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/al-burhan-fi-tafsir-al-quran/releases/latest/download/al-burhan-fi-tafsir-al-quran-ar-volumes.zip
       icon: download
 ---
 

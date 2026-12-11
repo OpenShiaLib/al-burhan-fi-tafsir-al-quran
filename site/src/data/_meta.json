@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "هاشم بن سلیمان بحرانی",
-  "volumes": 5
+  "volumes": 5,
+  "exports": "volumes"
 }
